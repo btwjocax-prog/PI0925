@@ -1,0 +1,4 @@
+2026-12-15 08:02:14,372 - INFO - Cliente ligado: Jorge (('127.0.0.1', 10302))
+2026-12-15 08:03:14,251 - INFO - Cliente ligado: Guilhas (('127.0.0.1', 6246))
+2026-12-15 08:03:46,616 - INFO - Cliente desligado: Jorge
+2026-12-15 08:03:47,393 - INFO - Cliente desligado: Guilhas
